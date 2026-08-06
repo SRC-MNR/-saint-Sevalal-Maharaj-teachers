@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<title>ವಿಶ್ವಕರ್ಮ ಜಕಣಾಚಾರಿ ಜಯಂತಿ ಭಾಷಣಗಳು</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@500;600;700;800&family=Noto+Sans+Kannada:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#212529;
+    --sub:#495057;
+    --accent:#b7791f;
+    --accent2:#d69e2e;
+    --paper:#fffdf8;
+    --border:#b7791f;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body{
+    margin:0;
+    padding:30px 16px;
+    background:#fdfaf3;
+    font-family:'Noto Sans Kannada','Baloo Tamma 2',sans-serif;
+    color:var(--ink);
+  }
+  .toolbar{
+    max-width:900px;
+    margin:0 auto 24px auto;
+    display:flex;
+    justify-content:center;
+  }
+  .print-btn{
+    background:var(--accent);
+    color:#fff;
+    border:none;
+    padding:12px 26px;
+    border-radius:10px;
+    font-family:inherit;
+    font-weight:700;
+    font-size:16px;
+    cursor:pointer;
+    box-shadow:0 6px 14px rgba(183,121,31,0.25);
+    display:flex;
+    align-items:center;
+    gap:8px;
+    transition:transform .2s ease;
+  }
+  .print-btn:hover{transform:translateY(-2px);}
+
+  .page-title{
+    max-width:900px;
+    margin:0 auto 30px auto;
+    text-align:center;
+  }
+  .page-title h1{
+    font-family:'Baloo Tamma 2',sans-serif;
+    font-size:32px;
+    font-weight:800;
+    color:var(--accent);
+    margin:0 0 6px 0;
+  }
+  .page-title p{
+    font-size:15px;
+    color:var(--sub);
+    margin:0;
+    letter-spacing:.5px;
+    text-transform:uppercase;
+    font-weight:600;
+  }
+
+  .speech-card{
+    max-width:900px;
+    margin:0 auto 40px auto;
+    background:var(--paper);
+    border:3px solid var(--border);
+    border-radius:22px;
+    padding:40px 44px;
+    position:relative;
+    box-shadow:0 12px 30px rgba(183,121,31,0.12);
+    page-break-inside:avoid;
+    page-break-after:always;
+  }
+  .speech-card::before{
+    content:"";
+    position:absolute;
+    inset:10px;
+    border:1px solid var(--accent2);
+    border-radius:14px;
+    pointer-events:none;
+  }
+  .speech-number{
+    position:absolute;
+    top:-22px;
+    left:36px;
+    background:var(--accent);
+    color:#fff;
+    font-weight:800;
+    font-size:15px;
+    padding:6px 18px;
+    border-radius:20px;
+    border:2px solid var(--accent2);
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+  }
+  .speech-title{
+    font-family:'Baloo Tamma 2',sans-serif;
+    font-size:24px;
+    font-weight:700;
+    color:var(--accent);
+    text-align:center;
+    margin:10px 0 22px 0;
+    padding-bottom:16px;
+    border-bottom:2px dashed var(--accent2);
+    page-break-after: avoid;
+  }
+  .speech-body p{
+    font-size:18px;
+    line-height:1.95;
+    color:var(--ink);
+    margin:0 0 18px 0;
+    text-align:justify;
+  }
+  .speech-body p:first-child{
+    font-weight:600;
+    color:var(--accent);
+  }
+  .speech-close{
+    text-align:center;
+    font-family:'Baloo Tamma 2',sans-serif;
+    font-weight:800;
+    font-size:20px;
+    color:var(--accent);
+    margin-top:24px;
+    padding-top:16px;
+    border-top:2px dashed var(--accent2);
+  }
+  .footer-note{
+    max-width:900px;
+    margin:0 auto;
+    text-align:center;
+    color:var(--sub);
+    font-size:13px;
+    padding-bottom:20px;
+  }
+
+  @media print{
+    body{background:#fff;padding:0;}
+    .toolbar{display:none;}
+    .page-title{margin-top:20px;}
+    .speech-card{
+      box-shadow:none;
+      margin:0 auto 0 auto;
+      border-width:2.5px;
+    }
+    .footer-note{display:none;}
+  }
+  @page{
+    size:A4;
+    margin:14mm;
+  }
+</style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <button class="print-btn" onclick="window.print()">🖨️ ಪ್ರಿಂಟ್ ತೆಗೆದುಕೊಳ್ಳಿ</button>
+  </div>
+
+  <div class="page-title">
+    <h1>⚙️ ವಿಶ್ವಕರ್ಮ ಜಕಣಾಚಾರಿ ಜಯಂತಿ ಭಾಷಣಗಳು</h1>
+    <p>ಶಿಲ್ಪಕಲೆ ಮತ್ತು ನಿರ್ಮಾಣದ ಹರಿಕಾರ - ಶಿಕ್ಷಕರಿಗಾಗಿ ವಿಶೇಷ ಸಂಗ್ರಹ</p>
+  </div>
+
+  <div class="speech-card">
+    <div class="speech-number">ಭಾಷಣ 1</div>
+    <div class="speech-title">ಮಹಾನ್ ಶಿಲ್ಪಿ ಅಮರಶಿಲ್ಪಿ ಜಕಣಾಚಾರಿ ಅವರ ಕೊಡುಗೆ</div>
+    <div class="speech-body">
+      <p>ಗೌರವಾನ್ವಿತ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರೇ, ನನ್ನೆಲ್ಲಾ ಸಹೋದ್ಯೋಗಿ ಮಿತ್ರರೇ ಮತ್ತು ನನ್ನ ಪ್ರೀತಿಯ ವಿದ್ಯಾರ್ಥಿ ವಿದ್ಯಾರ್ಥಿನಿಯರೇ, ಎಲ್ಲರಿಗೂ ವಿಶ್ವಕರ್ಮ ಜಕಣಾಚಾರಿ ಜಯಂತಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು.</p>
+      <p>ಭಾರತೀಯ ಶಿಲ್ಪಕಲೆಯ ಸುವರ್ಣ ಯುಗದಲ್ಲಿ ಕಲ್ಲುಗಳಿಗೆ ಜೀವತುಂಬಿ, ಬೆರಗು ಮೂಡಿಸುವಂತಹ ಅದ್ಭುತ ದೇವಾಲಯಗಳನ್ನು ನಿರ್ಮಿಸಿದ ಅಮರಶಿಲ್ಪಿ ಜಕಣಾಚಾರಿ ಅವರ ಜನ್ಮದಿನವನ್ನು ನಾವೆಲ್ಲರೂ ಅತ್ಯಂತ ಹೆಮ್ಮೆಯಿಂದ ಆಚರಿಸುತ್ತಿದ್ದೇವೆ. ಅವರು ಕೇವಲ ಒಬ್ಬ ಶಿಲ್ಪಿಯಲ್ಲ, ಬದಲಿಗೆ ಭಾರತೀಯ ವಾಸ್ತುಶಿಲ್ಪದ ಹೆಮ್ಮೆಯ ಪ್ರತೀಕ.</p>
+      <p>ಬೇಲೂರು, ಹಳೇಬೀಡು, ಸೋಮನಾಥಪುರ ಸೇರಿದಂತೆ ಕಲ್ಯಾಣ ಚಾಲುಕ್ಯರು ಮತ್ತು ಹೊಯ್ಸಳರ ಕಾಲದ ದೇವವಾಲಯಗಳ ಕಲಾಕೈಕರ್ಯಗಳಲ್ಲಿ ಜಕಣಾಚಾರಿ ಮತ್ತು ಅವರ ವಂಶಸ್ಥರ ಕರಕುಶಲತೆಯು ಇಂದಿಗೂ ಜಗತ್ತಿನ ಕಣ್ಣು ಕುಕ್ಕುವಂತಿದೆ. ಕಲ್ಲಿನಲ್ಲಿ ಸಂಗೀತವನ್ನು ನುಡಿಸಿದವರಂತೆ ಕಲಾಕೃತಿಗಳನ್ನು ಕೆತ್ತಿದ ಅವರ ನೈಪುಣ್ಯತೆ ಸಾಟಿಯಿಲ್ಲದ್ದು.</p>
+      <p>ಶಿಕ್ಷಕರಾದ ನಾವು ನಮ್ಮ ಪುರಾತನ ಕಲೆ ಮತ್ತು ಶಿಲ್ಪಕಲೆಯ ಮಹತ್ವವನ್ನು ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ತಿಳಿಸಿಕೊಡಬೇಕು.</p>
+    </div>
+    <div class="speech-close">ಅಮರಶಿಲ್ಪಿ ಜಕಣಾಚಾರಿಗೆ ಜೈ!</div>
+  </div>
+
+  <div class="speech-card">
+    <div class="speech-number">ಭಾಷಣ 2</div>
+    <div class="speech-title">ವಿಶ್ವಕರ್ಮ ವೃತ್ತಿಪರತೆ ಮತ್ತು ಕಾಯಕ ನಿಷ್ಠೆ</div>
+    <div class="speech-body">
+      <p>ವೇದಿಕೆಯಲ್ಲಿರುವ ಗಣ್ಯರೆ, ಹಿರಿಯ ಗುರುಗಳೇ ಮತ್ತು ನನ್ನ ಮುದ್ದು ವಿದ್ಯಾರ್ಥಿಗಳೇ, ನಿಮ್ಮೆಲ್ಲರಿಗೂ ವಿಶ್ವಕರ್ಮ ಜಕಣಾಚಾರಿ ಜಯಂತಿಯ ಶುಭಾಶಯಗಳು.</p>
+      <p>ವಿಶ್ವಕರ್ಮ ಸಮುದಾಯವು ಲೋಹಗೆಲಸ, ಮರಗೆಲಸ, ಶಿಲ್ಪಕಲೆ, ಕಮ್ಮಾರಿಕೆ ಮತ್ತು ಸುವರ್ಣಕಾರಿಕೆ ಮುಂತಾದ ಸೃಜನಶೀಲ ಹಾಗೂ ಕೌಶಲ್ಯಪೂರ್ಣ ವೃತ್ತಿಗಳಿಗೆ ಮೂಲವಾಗಿದೆ. ಕೈಯ ಕೌಶಲ್ಯ ಮತ್ತು ಬುದ್ಧಿಯ ಚಾತುರ್ಯದಿಂದ ಸಮಾಜಕ್ಕೆ ಅವಶ್ಯವಿರುವ ಉಪಕರಣಗಳು ಮತ್ತು ನಿರ್ಮಾಣಗಳನ್ನು ನೀಡಿದವರು ವಿಶ್ವಕರ್ಮರು.</p>
+      <p>ಜಕಣಾಚಾರಿ ಅವರ ಜೀವನವು ನಮಗೆ ಕಾಯಕ ನಿಷ್ಠೆ ಮತ್ತು ಪರಿಪೂರ್ಣತೆಯ ಪಾಠವನ್ನು ಕಲಿಸುತ್ತದೆ. ತಾವು ಮಾಡುವ ಕೆಲಸದಲ್ಲಿ ಶ್ರದ್ಧೆ, ಸಮರ್ಪಣಾ ಭಾವವಿದ್ದರೆ ಅದುವೇ ಅತ್ಯಂತ ದೊಡ್ಡ ಪೂಜೆ ಎಂಬ ಸಂದೇಶವನ್ನು ಅವರ ಕೃತಿಗಳು ಸಾರುತ್ತವೆ.</p>
+      <p>ಮಕ್ಕಳೇ, ನಿಮ್ಮ ಪ್ರತಿಯೊಂದು ಕಲಿಕೆ ಮತ್ತು ಕೆಲಸದಲ್ಲೂ ಕೌಶಲ್ಯ ಹಾಗೂ ಪ್ರಾಮಾಣಿಕತೆಯನ್ನು ರೂಢಿಸಿಕೊಳ್ಳಿ.</p>
+    </div>
+    <div class="speech-close">ಕೌಶಲ್ಯ ಮತ್ತು ಕಾಯಕವೇ ಶ್ರೇಷ್ಠ!</div>
+  </div>
+
+  <div class="speech-card">
+    <div class="speech-number">ಭಾಷಣ 3</div>
+    <div class="speech-title">ಕನ್ನಡ ನಾಡಿನ ವಾಸ್ತುಶಿಲ್ಪ ಮತ್ತು ಜಕಣಾಚಾರಿಯವರ ಕೀರ್ತಿ</div>
+    <div class="speech-body">
+      <p>ಗೌರವಾನ್ವಿತ ಅತಿಥಿಗಳೇ ಮತ್ತು ನನ್ನ ಪ್ರೀತಿಯ ಸಹೋದ್ಯೋಗಿಗಳೇ, ಎಲ್ಲರಿಗೂ ನಮಸ್ಕಾರ.</p>
+      <p>ಕರ್ನಾಟಕದ ಇತಿಹಾಸದಲ್ಲಿ ವಾಸ್ತುಶಿಲ್ಪಕ್ಕೆ ಅಗ್ರಸ್ಥಾನವಿದೆ. ಜಕಣಾಚಾರಿ ಅವರು ನಿರ್ಮಿಸಿದ ಅಥವಾ ಅವರ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ರೂಪುಗೊಂಡ ದೇವಾಲಯಗಳು ಭಾರತೀಯ ಸಂಸ್ಕೃತಿಯ ಉತ್ತುಂಗತೆಯನ್ನು ಬಿಂಬಿಸುತ್ತವೆ. ದೇವಾಲಯಗಳ ಗೋಡೆಗಳ ಮೇಲೆ ಕೆತ್ತಲಾಗಿರುವ ರಾಮಾಯಣ, ಮಹಾಭಾರತದ ಕಥೆಗಳು ಹಾಗೂ ನೃತ್ಯ ಭಂಗಿಗಳು ನಮ್ಮ ಪೂರ್ವಿಕರ ಕಲಾಪ್ರೌಢಿಮೆಗೆ ಸಾಕ್ಷಿಯಾಗಿದೆ.</p>
+      <p>ಶಿಲ್ಪಕಲೆಯಲ್ಲಿ ಅಪ್ರತಿಮ ಸಾಧನೆ ಮಾಡಿದ ಜಕಣಾಚಾರಿಯವರ ಸ್ಮರಣಾರ್ಥ ಕರ್ನಾಟಕ ಸರ್ಕಾರವು ಪ್ರತಿವರ್ಷ 'ಜಕಣಾಚಾರಿ ಪ್ರಶಸ್ತಿ'ಯನ್ನು ನೀಡಿ ಕಲಾ ಸಾಧಕರನ್ನು ಗೌರವಿಸುತ್ತಿರುವುದು ಹೆಮ್ಮೆಯ ವಿಷಯವಾಗಿದೆ.</p>
+      <p>ಶಿಕ್ಷಕರಾದ ನಾವು ನಮ್ಮ ಸಾಂಸ್ಕೃತಿಕ ಪರಂಪರೆಯನ್ನು ಮುಂದಿನ ಪೀಳಿಗೆಗೆ ತಲುಪಿಸುವ ಜವಾಬ್ದಾರಿಯನ್ನು ಹೊರಬೇಕು.</p>
+    </div>
+    <div class="speech-close">ಕನ್ನಡ ನಾಡಿನ ಶಿಲ್ಪಕಲೆ ವಿಶ್ವವಿಖ್ಯಾತ!</div>
+  </div>
+
+  <div class="speech-card">
+    <div class="speech-number">ಭಾಷಣ 4</div>
+    <div class="speech-title">ಕಲೆ ಮತ್ತು ವಿಜ್ಞಾನದ ಸಂಗಮ ಹಾಗೂ ಸೃಜನಶೀಲತೆ</div>
+    <div class="speech-body">
+      <p>ಸಭೆಯಲ್ಲಿರುವ ಹಿರಿಯರೆ ಹಾಗೂ ನನ್ನ ಮುದ್ದು ಮಕ್ಕಳೇ, ಇಂದಿನ ಈ ವಿಶೇಷ ದಿನದ ಶುಭಾಶಯಗಳು.</p>
+      <p>ಪ್ರಾಚೀನ ಭಾರತೀಯ ಶಿಲ್ಪಕಲೆಯು ಕೇವಲ ಕಲೆಯಲ್ಲ, ಅದರಲ್ಲಿ ಗಣಿತ, ಭೌತಶಾಸ್ತ್ರ ಮತ್ತು ಜ್ಯಾಮಿತಿಯ ಅದ್ಭುತ ವಿಜ್ಞಾನ ಅಡಗಿದೆ. ಜಕಣಾಚಾರಿ ಮತ್ತು ಇತರ ಶಿಲ್ಪಿಗಳು ಬಳಸಿದ ಅಳತೆಗಳು, ಕಲ್ಲಿನ ಆಯ್ಕೆ ಮತ್ತು ತೂಕ ಸಮತೋಲನದ ವಿಧಾನಗಳು ಅಂದಿನ ವೈಜ್ಞಾನಿಕ ಪ್ರಗತಿಗೆ ಕನ್ನಡಿ ಹಿಡಿಯುತ್ತವೆ.</p>
+      <p>ಇಂದಿನ ತಂತ್ರಜ್ಞಾನ ಯುಗದಲ್ಲಿ ಸೃಜನಶೀಲತೆ ಮತ್ತು ಕೌಶಲ್ಯದ ಮಹತ್ವ ಬಹಳಷ್ಟಿದೆ. ಯುವಕರು ಸಾಂಪ್ರದಾಯಿಕ ಕಲೆಗಳನ್ನು ಉಳಿಸುತ್ತಲೇ ಆಧುನಿಕ ವಿಜ್ಞಾನ ಮತ್ತು ತಂತ್ರಜ್ಞಾನದಲ್ಲಿಯೂ ಸಾಧನೆ ಮಾಡಬೇಕು.</p>
+      <p>ಮಕ್ಕಳೇ, ನಿಮ್ಮ ಸೃಜನಶೀಲ ಆಲೋಚನೆಗಳಿಗೆ ಕಲಾತ್ಮಕ ರೂಪ ನೀಡಿ ಉತ್ತಮ ಭವಿಷ್ಯವನ್ನು ರೂಪಿಸಿಕೊಳ್ಳಿ.</p>
+    </div>
+    <div class="speech-close">ಸೃಜನಶೀಲತೆಯೇ ಪ್ರಗತಿಯ ಸೋಪಾನ!</div>
+  </div>
+
+  <div class="speech-card" style="page-break-after:auto;">
+    <div class="speech-number">ಭಾಷಣ 5</div>
+    <div class="speech-title">ವಿಶ್ವಕರ್ಮ ಜಕಣಾಚಾರಿ ಜಯಂತಿಯ ಮಹತ್ವ ಮತ್ತು ನಮ್ಮ ಕರ್ತವ್ಯ</div>
+    <div class="speech-body">
+      <p>ವೇದಿಕೆಯಲ್ಲಿರುವ ಗಣ್ಯರೇ ಮತ್ತು ನನ್ನೆಲ್ಲಾ ಆತ್ಮೀಯ ವಿದ್ಯಾರ್ಥಿ ಮಿತ್ರರೇ, ಎಲ್ಲರಿಗೂ ವಿಶ್ವಕರ್ಮ ಜಕಣಾಚಾರಿ ಜಯಂತಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು.</p>
+      <p>ಇಂದು ನಾವು ಅಮರಶಿಲ್ಪಿ ಜಕಣಾಚಾರಿಯವರ ಜಯಂತಿಯನ್ನು ಆಚರಿಸುವ ಮೂಲಕ ನಮ್ಮ ಶ್ರೇಷ್ಠ ಇತಿಹಾಸವನ್ನು ಸ್ಮರಿಸುತ್ತಿದ್ದೇವೆ. ಅವರ ಕಲಾ ನೈಪುಣ್ಯ, ಪರಿಶ್ರಮ ಮತ್ತು ಸಮರ್ಪಣಾ ಭಾವವನ್ನು ನಮ್ಮ ಜೀವನದಲ್ಲಿ ಅಳವಡಿಸಿಕೊಳ್ಳುವುದು ನಮ್ಮೆಲ್ಲರ ಕರ್ತವ್ಯವಾಗಿದೆ.</p>
+      <p>ವಿದ್ಯಾರ್ಥಿಗಳಾದ ನೀವು ಕಷ್ಟಪಟ್ಟು ಓದಿ, ನಿಮ್ಮ ಕೈಯಿಂದ ಅಥವಾ ಬುದ್ಧಿಯಿಂದ ಸಮಾಜಕ್ಕೆ ಉಪಯುಕ್ತವಾದ ಒಳ್ಳೆಯ ಕೆಲಸಗಳನ್ನು ಮಾಡಿ ದೇಶದ ಅಭಿವೃದ್ಧಿಗೆ ಕೈಜೋಡಿಸಬೇಕು. ಜಕಣಾಚಾರಿಯವರ ಆಶೀರ್ವಾದ ನಮ್ಮೆಲ್ಲರ ಮೇಲೆ ಸದಾ ಇರಲಿ.</p>
+      <p>ಮತ್ತೊಮ್ಮೆ ನಿಮ್ಮೆಲ್ಲರಿಗೂ ವಿಶ್ವಕರ್ಮ ಜಕಣಾಚಾರಿ ಜಯಂತಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು.</p>
+    </div>
+    <div class="speech-close">ಅಮರಶಿಲ್ಪಿ ಜಕಣಾಚಾರಿ ಸ್ಮರಣೆ ಸದಾ ಇರಲಿ!</div>
+  </div>
+
+  <div class="footer-note">ಪ್ರತಿ ಭಾಷಣವೂ ಪ್ರಿಂಟ್ ಮಾಡಿದಾಗ ಪ್ರತ್ಯೇಕ ಪುಟದಲ್ಲಿ ಮೂಡುತ್ತದೆ</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <!-- ಇದು ಮೊಬೈಲ್‌ನಲ್ಲಿಯೂ ಡೆಸ್ಕ್‌ಟಾಪ್ ವ್ಯೂ ಬರುವುದನ್ನು ಖಚಿತಪಡಿಸುತ್ತದೆ -->
+    <meta name="viewport" content="width=1200, initial-scale=1.0">
+    <title>ನಿಮ್ಮ ಪೇಜ್ ಶೀರ್ಷಿಕೆ</title>
+</head>
+
+
+
+
+
+
+
+
+
+
+
+<style>
+@media print{
+  .no-print{
+    display:none !important;
+  }
+}
+</style>
+
+<div class="no-print" style="text-align:center;margin:15px 0;">
+  <a href="https://bilingualmediumschools.blogspot.com/2026/04/home-page.html"
+     target="_blank"
+     style="display:inline-block;
+            background:#1565c0;
+            color:#fff;
+            text-decoration:none;
+            padding:10px 18px;
+            border-radius:8px;
+            font-weight:bold;
+            font-size:16px;">
+<br> ರಚನೆ: ಮನೋಹರ್ ಆರ್‌ ಕೆ.ಜಿ.ಎಫ್<br>
+    🌐 School Resource Centre – Click Here to Visit
+  </a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
